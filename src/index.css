@@ -1,1 +1,596 @@
+
 @import "tailwindcss";
+
+/* ==============================
+   CYBER BACKGROUND
+================================ */
+
+.cyber-grid {
+  background-image:
+    linear-gradient(rgba(0, 180, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 180, 255, 0.07) 1px, transparent 1px);
+  background-size: 45px 45px;
+  mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+.cyber-glow {
+  background:
+    radial-gradient(circle at 70% 35%, rgba(0, 140, 255, 0.20), transparent 35%),
+    radial-gradient(circle at 15% 70%, rgba(130, 40, 255, 0.15), transparent 35%);
+}
+
+/* ==============================
+   HERO ANIMATION
+================================ */
+
+.hero-content {
+  animation: heroEnter 1s ease-out both;
+}
+
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Orbit floating */
+
+.animate-orbit-float {
+  animation: orbitFloat 5s ease-in-out infinite;
+}
+
+@keyframes orbitFloat {
+  0%, 100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -12px;
+  }
+}
+
+/* Center glow */
+
+.animate-center-glow {
+  animation: centerGlow 3s ease-in-out infinite;
+}
+
+@keyframes centerGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 5px rgba(34, 211, 238, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 0 22px rgba(34, 211, 238, 0.9));
+  }
+}
+
+/* Gradient animation */
+
+.animate-gradient {
+  background-size: 200% auto;
+  animation: gradientMove 4s linear infinite;
+}
+
+@keyframes gradientMove {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Animated underline */
+
+.animate-line {
+  animation: lineGlow 3s ease-in-out infinite;
+}
+
+@keyframes lineGlow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(34, 211, 238, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(34, 211, 238, 0.8);
+  }
+}
+
+/* ==============================
+   TECH ORBIT
+================================ */
+
+.tech-orbit {
+  position: relative;
+  width: 390px;
+  height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px solid rgba(0, 195, 255, 0.3);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  width: 100%;
+  height: 100%;
+  animation: rotateOrbit 18s linear infinite;
+}
+
+.orbit-two {
+  width: 80%;
+  height: 80%;
+  border-color: rgba(160, 70, 255, 0.5);
+  animation: rotateOrbit 12s linear infinite reverse;
+}
+
+.orbit-three {
+  width: 62%;
+  height: 62%;
+  border-color: rgba(0, 200, 255, 0.6);
+  box-shadow: 0 0 30px rgba(0, 180, 255, 0.15);
+}
+
+@keyframes rotateOrbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Center circle */
+
+.tech-center {
+  width: 175px;
+  height: 175px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #101a38, #080b20);
+  border: 2px solid #16c9f5;
+  box-shadow: 0 0 35px rgba(0, 190, 255, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* Floating cards */
+
+.tech-card {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: rgba(15, 25, 50, 0.9);
+  border: 1px solid rgba(0, 190, 255, 0.35);
+  border-radius: 12px;
+  color: white;
+  font-size: 12px;
+  backdrop-filter: blur(12px);
+  animation: floating 4s ease-in-out infinite;
+  box-shadow: 0 0 20px rgba(0, 150, 255, 0.08);
+}
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-13px);
+  }
+}
+
+.tech-react {
+  top: 8%;
+  left: 12%;
+}
+
+.tech-js {
+  top: 17%;
+  right: 0;
+  animation-delay: 0.5s;
+}
+
+.tech-node {
+  bottom: 15%;
+  right: 0;
+  animation-delay: 1s;
+}
+
+.tech-mongo {
+  bottom: 5%;
+  left: 20%;
+  animation-delay: 1.5s;
+}
+
+.tech-ts {
+  top: 48%;
+  right: -8%;
+  animation-delay: 2s;
+}
+
+.tech-css {
+  top: 45%;
+  left: -5%;
+  animation-delay: 0.8s;
+}
+
+/* ==============================
+   HOME PAGE RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .tech-orbit {
+    width: 300px;
+    height: 300px;
+  }
+
+  .tech-center {
+    width: 140px;
+    height: 140px;
+  }
+
+  .tech-card {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .tech-ts {
+    right: -3%;
+  }
+
+  .tech-css {
+    left: -3%;
+  }
+}
+
+@media (max-width: 380px) {
+  .tech-orbit {
+    width: 260px;
+    height: 260px;
+  }
+}
+
+/* ==============================
+   ABOUT PAGE - SCRAPBOOK DESIGN
+================================ */
+
+.about-page {
+  position: relative;
+  height: calc(100vh - 80px);
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #f1ece8;
+  color: #332d30;
+  padding: 20px 25px;
+  font-family: "Trebuchet MS", sans-serif;
+  background-image: radial-gradient(#c9bdb7 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+
+.about-container {
+  max-width: 1100px;
+  width: 100%;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* Decorative colors */
+
+.about-decoration {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.top-decoration {
+  top: 0;
+}
+
+.bottom-decoration {
+  bottom: 0;
+}
+
+.about-decoration span {
+  width: 19px;
+  height: 38px;
+  border-radius: 0 0 15px 15px;
+  background: #f2c94c;
+}
+
+.bottom-decoration span {
+  border-radius: 15px 15px 0 0;
+}
+
+.about-decoration span:nth-child(2) {
+  background: #71c9ef;
+}
+
+.about-decoration span:nth-child(3) {
+  background: #f16b70;
+}
+
+.about-decoration span:nth-child(4) {
+  background: #a47be0;
+}
+
+.about-decoration span:nth-child(5) {
+  background: #f39b36;
+}
+
+.about-decoration span:nth-child(6) {
+  background: #9bd32d;
+}
+
+/* About Hero */
+
+.about-hero {
+  display: grid;
+  grid-template-columns: 0.85fr 1.4fr;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 25px;
+}
+
+.profile-photo-area {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+}
+
+.photo-frame {
+  position: relative;
+  width: 200px;
+  height: 225px;
+  padding: 12px;
+  background: #d8d6d2;
+  box-shadow: 0 8px 18px #0002;
+  transform: rotate(-7deg);
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #c5d6df;
+}
+
+.photo-label {
+  position: absolute;
+  top: -22px;
+  left: 35px;
+  color: #a65d80;
+  font-size: 23px;
+  font-weight: 900;
+  transform: rotate(-5deg);
+}
+
+.smile-sticker {
+  position: absolute;
+  bottom: 0;
+  right: 20px;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6cc45;
+  border: 4px solid white;
+  border-radius: 50%;
+  font-size: 35px;
+  color: #594b35;
+  transform: rotate(12deg);
+}
+
+.star-sticker {
+  position: absolute;
+  top: 10px;
+  right: 5px;
+  color: #f4bd3c;
+  font-size: 55px;
+}
+
+/* Introduction */
+
+.hello-heading {
+  font-size: clamp(48px, 7vw, 76px);
+  font-weight: 900;
+  color: #392f30;
+  letter-spacing: -3px;
+  text-shadow: 3px 4px 0 #d3c7c2;
+}
+
+.hello-heading span {
+  color: #f1b93e;
+}
+
+.intro-cloud {
+  position: relative;
+  background: #b8d0e9;
+  padding: 25px 30px;
+  border-radius: 45% 35% 40% 30%;
+  transform: rotate(-1deg);
+}
+
+.intro-cloud p {
+  position: relative;
+  transform: rotate(1deg);
+  font-size: 15px;
+  line-height: 1.7;
+  color: #34353c;
+  margin-bottom: 10px;
+}
+
+/* About Details */
+
+.about-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.section-heading {
+  position: relative;
+  display: inline-block;
+  min-width: 230px;
+  padding: 0 15px 8px;
+  margin-bottom: 15px;
+  font-size: 31px;
+  font-weight: 900;
+  color: #393033;
+  z-index: 1;
+}
+
+.section-heading::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 0;
+  width: 100%;
+  height: 19px;
+  border-radius: 20px;
+  z-index: -1;
+  transform: rotate(-2deg);
+}
+
+.green-heading::after {
+  background: #a4dc5b;
+}
+
+.purple-heading::after {
+  background: #b18be2;
+}
+
+/* Detail Rows */
+
+.detail-row {
+  display: grid;
+  grid-template-columns: 35px 80px 1fr;
+  align-items: start;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.detail-icon {
+  font-size: 22px;
+}
+
+.detail-label {
+  color: #72b83b;
+  font-weight: 900;
+}
+
+.detail-value {
+  color: #494044;
+  line-height: 1.6;
+}
+
+/* Contact Rows */
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 14px;
+  color: #494044;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-row:hover {
+  color: #8659bd;
+  transform: translateX(5px);
+}
+
+.contact-icon {
+  font-size: 23px;
+}
+
+/* ==============================
+   ABOUT PAGE MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .about-page {
+    height: auto;
+    min-height: calc(100vh - 80px);
+    overflow: visible;
+    padding: 70px 20px;
+  }
+
+  .about-hero {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .intro-area {
+    text-align: center;
+  }
+
+  .intro-cloud {
+    padding: 25px;
+  }
+
+  .about-details {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .section-heading {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 420px) {
+  .photo-frame {
+    width: 190px;
+    height: 225px;
+  }
+
+  .detail-row {
+    grid-template-columns: 30px 65px 1fr;
+    font-size: 12px;
+  }
+}
+
+/* ==============================
+   HIDE SCROLLBAR
+================================ */
+
+html {
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==============================
+   REDUCED MOTION ACCESSIBILITY
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-content,
+  .animate-orbit-float,
+  .animate-center-glow,
+  .tech-card,
+  .animate-gradient,
+  .animate-line {
+    animation: none;
+  }
+}

@@ -1,38 +1,159 @@
 
 function About() {
   return (
-    <section className="min-h-screen bg-slate-950 text-white px-10 py-20">
+    <section className="about-page h-[calc(100vh-80px)] overflow-hidden flex items-center">
 
-      <div className="max-w-5xl mx-auto">
+      {/* Decorative top colors */}
+      <div className="about-decoration top-decoration">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
 
-        <h1 className="text-4xl font-bold text-center mb-12">
-          About <span className="text-cyan-400">Me</span>
-        </h1>
+      <div className="about-container w-full">
 
-        <div className="bg-slate-900 p-10 rounded-2xl border border-slate-800">
+        {/* Intro Section */}
+        <div className="about-hero">
 
-          <h2 className="text-3xl font-semibold mb-5">
-            Pallavi Barik
-          </h2>
+          {/* Profile Photo */}
+          <div className="profile-photo-area">
+            <div className="photo-frame">
+              <img
+                src="/profile.jpg"
+                alt="Pallabi Barik"
+                className="profile-photo"
+              />
+            </div>
 
-          <h3 className="text-xl text-cyan-400 mb-6">
-            MERN Stack Developer
-          </h3>
+            <div className="smile-sticker">☺</div>
+            <div className="star-sticker">✦</div>
+          </div>
 
-          <p className="text-gray-400 leading-8 text-lg">
-            I am a passionate MERN Stack Developer with a
-            Master's degree in Computer Applications.
+          {/* Introduction */}
+          <div className="intro-area">
 
-            I have knowledge of HTML, CSS, JavaScript,
-            React.js, Node.js, Express.js and MongoDB.
+            <h1 className="hello-heading">
+              Hello! <span>✦</span>
+            </h1>
 
-            I enjoy building responsive and user-friendly
-            web applications. I am looking for an opportunity
-            to start my career as a developer.
-          </p>
+            <div className="intro-cloud">
+              <p>
+                Hello! I'm Pallabi Barik, a passionate MERN Stack
+                Developer with a Master's degree in Computer
+                Applications. I enjoy creating modern, responsive
+                and user-friendly web applications using React,
+                JavaScript and other web technologies.
+              </p>
+
+              <p>
+                I love learning new technologies, solving problems
+                and turning creative ideas into meaningful digital
+                experiences. I'm looking forward to starting my
+                professional journey as a developer.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        {/* About and Contact */}
+        <div className="about-details">
+
+          {/* About Me */}
+          <div className="detail-column">
+
+            <h2 className="section-heading green-heading">
+              About Me
+            </h2>
+
+            <div className="detail-row">
+              <span className="detail-icon">🎓</span>
+              <span className="detail-label">Education</span>
+              <span className="detail-value">
+                Master of Computer Applications
+              </span>
+            </div>
+
+            <div className="detail-row">
+              <span className="detail-icon">🏫</span>
+              <span className="detail-label">College</span>
+              <span className="detail-value">
+                College of IT and Management Education
+              </span>
+            </div>
+
+            <div className="detail-row">
+              <span className="detail-icon">📅</span>
+              <span className="detail-label">Year</span>
+              <span className="detail-value">2024</span>
+            </div>
+
+            <div className="detail-row">
+              <span className="detail-icon">💻</span>
+              <span className="detail-label">Role</span>
+              <span className="detail-value">
+                MERN Stack Developer
+              </span>
+            </div>
+
+          </div>
+
+          {/* Contact */}
+          <div className="detail-column">
+
+            <h2 className="section-heading purple-heading">
+              Let's Connect
+            </h2>
+
+            <a
+              href="https://github.com/pallabibarik44-pallabi"
+              target="_blank"
+              rel="noreferrer"
+              className="contact-row"
+            >
+              <span className="contact-icon">🐙</span>
+              <span>GitHub Profile ↗</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noreferrer"
+              className="contact-row"
+            >
+              <span className="contact-icon">💼</span>
+              <span>LinkedIn ↗</span>
+            </a>
+
+            <a
+              href="mailto:pallabibarik44@gmail.com"
+              className="contact-row"
+            >
+              <span className="contact-icon">✉️</span>
+              <span>pallabibarik44@gmail.com</span>
+            </a>
+
+            <div className="contact-row">
+              <span className="contact-icon">🚀</span>
+              <span>Open to Developer Opportunities</span>
+            </div>
+
+          </div>
 
         </div>
 
+      </div>
+
+      {/* Bottom decorations */}
+      <div className="about-decoration bottom-decoration">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </div>
 
     </section>
