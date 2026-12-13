@@ -15,6 +15,7 @@ function About() {
 
       <div className="about-container w-full">
 
+
         {/* Intro Section */}
         <div className="about-hero">
 

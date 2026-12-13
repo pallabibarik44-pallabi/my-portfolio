@@ -13,7 +13,7 @@ function Footer() {
           {/* Brand */}
           <div className="text-center md:text-left">
             <h2 className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-purple-400">
-              Pallavi Barik.
+              Pallabi Barik.
             </h2>
 
             <p className="text-gray-400 text-sm mt-3">
