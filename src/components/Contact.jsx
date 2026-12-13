@@ -1,16 +1,59 @@
 
+import { useState } from "react";
+
 function Contact() {
+  const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState("");
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+
+    setLoading(true);
+    setStatus("");
+
+    const formData = new FormData(e.target);
+
+    const data = Object.fromEntries(formData.entries());
+
+    data.access_key = "9bc27ccb-74cf-48d6-9931-cc03b121c7ad";
+    data.subject = "New Portfolio Contact Message";
+
+    try {
+      const response = await fetch(
+        "https://api.web3forms.com/submit",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify(data),
+        }
+      );
+
+      const result = await response.json();
+
+      if (result.success) {
+        setStatus("Message sent successfully! Thank you for contacting me.");
+        e.target.reset();
+      } else {
+        setStatus("Message could not be sent. Please try again.");
+      }
+    } catch (error) {
+      setStatus("Something went wrong. Please try again.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
   return (
     <section className="relative h-[calc(100vh-80px)] overflow-hidden bg-[#030514] text-white px-6 py-4">
 
-      {/* Background Effects */}
       <div className="absolute inset-0 cyber-grid"></div>
       <div className="absolute inset-0 cyber-glow"></div>
 
-      {/* Main Content */}
       <div className="relative z-10 max-w-6xl mx-auto h-full flex flex-col justify-center">
 
-        {/* Heading */}
         <div className="text-center mb-6">
           <h1 className="text-3xl md:text-4xl font-bold">
             Contact <span className="text-cyan-400">Me</span>
@@ -21,10 +64,8 @@ function Contact() {
           </p>
         </div>
 
-        {/* Contact Grid */}
         <div className="grid md:grid-cols-2 gap-6 items-center">
 
-          {/* Left Side */}
           <div className="space-y-4">
 
             <div>
@@ -39,7 +80,6 @@ function Contact() {
               </p>
             </div>
 
-            {/* Email Card */}
             <a
               href="mailto:pallabibarik44@gmail.com"
               className="block border border-cyan-500/30 bg-slate-900/70 rounded-xl p-4 hover:border-cyan-400 transition"
@@ -50,13 +90,11 @@ function Contact() {
               </p>
             </a>
 
-            {/* Location Card */}
             <div className="border border-purple-500/30 bg-slate-900/70 rounded-xl p-4">
               <p className="text-purple-400 text-sm mb-1">Location</p>
               <p className="text-sm md:text-base">Noida, India</p>
             </div>
 
-            {/* Availability Card */}
             <div className="border border-cyan-500/30 bg-slate-900/70 rounded-xl p-4">
               <p className="text-cyan-400 text-sm mb-1">Availability</p>
               <p className="text-sm md:text-base">
@@ -66,7 +104,6 @@ function Contact() {
 
           </div>
 
-          {/* Right Side - Contact Form */}
           <div className="border border-cyan-500/30 bg-slate-900/80 rounded-2xl p-5 md:p-6 shadow-lg shadow-cyan-500/10">
 
             <h2 className="text-xl font-bold mb-4">
@@ -74,16 +111,9 @@ function Contact() {
             </h2>
 
             <form
-              action="https://formsubmit.co/pallabibarik44@gmail.com"
-              method="POST"
+              onSubmit={handleSubmit}
               className="flex flex-col gap-3"
             >
-
-              <input
-                type="hidden"
-                name="_subject"
-                value="New Portfolio Contact Message"
-              />
 
               <input
                 type="text"
@@ -119,10 +149,17 @@ function Contact() {
 
               <button
                 type="submit"
-                className="w-full py-3 rounded-lg bg-cyan-500 text-black font-bold hover:bg-cyan-400 transition duration-300"
+                disabled={loading}
+                className="w-full py-3 rounded-lg bg-cyan-500 text-black font-bold hover:bg-cyan-400 transition duration-300 disabled:opacity-50"
               >
-                Send Message →
+                {loading ? "Sending..." : "Send Message →"}
               </button>
+
+              {status && (
+                <p className="text-center text-sm text-cyan-400 mt-2">
+                  {status}
+                </p>
+              )}
 
             </form>
           </div>
