@@ -14,13 +14,11 @@ function Skills() {
   return (
     <section className="relative h-[calc(100vh-80px)] overflow-hidden bg-[#030514] text-white px-6 md:px-10 py-4">
 
-      {/* Background Effects */}
       <div className="absolute inset-0 cyber-grid"></div>
       <div className="absolute inset-0 cyber-glow"></div>
 
       <div className="relative z-10 max-w-6xl mx-auto h-full flex flex-col justify-center">
 
-        {/* Heading */}
         <div className="text-center mb-7">
           <span className="text-cyan-400 text-xs md:text-sm tracking-[5px]">
             MY TECHNICAL EXPERTISE
@@ -40,7 +38,6 @@ function Skills() {
           </p>
         </div>
 
-        {/* Skills Cards */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
 
           {skills.map((skill, index) => (

@@ -3,14 +3,14 @@ function Footer() {
   return (
     <footer className="relative overflow-hidden bg-[#030514] text-white px-6 pt-16 pb-8 border-t border-cyan-500/20">
 
-      {/* Background Glow */}
+
       <div className="absolute w-72 h-72 bg-cyan-500/10 blur-[120px] rounded-full -top-32 left-1/2 -translate-x-1/2"></div>
 
       <div className="relative z-10 max-w-6xl mx-auto">
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-8">
 
-          {/* Brand */}
+       
           <div className="text-center md:text-left">
             <h2 className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-purple-400">
               Pallabi Barik.
@@ -25,7 +25,6 @@ function Footer() {
             </p>
           </div>
 
-          {/* Social Links */}
           <div className="flex items-center gap-4">
 
             <a
@@ -48,10 +47,8 @@ function Footer() {
 
         </div>
 
-        {/* Divider */}
         <div className="h-px bg-gradient-to-r from-transparent via-cyan-500/40 to-transparent my-10"></div>
 
-        {/* Bottom */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
 
           <p className="text-gray-500 text-xs text-center">

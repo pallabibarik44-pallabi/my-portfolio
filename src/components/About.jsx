@@ -3,7 +3,7 @@ function About() {
   return (
     <section className="about-page h-[calc(100vh-80px)] overflow-hidden flex items-center">
 
-      {/* Decorative top colors */}
+   
       <div className="about-decoration top-decoration">
         <span></span>
         <span></span>
@@ -16,10 +16,10 @@ function About() {
       <div className="about-container w-full">
 
 
-        {/* Intro Section */}
+        
         <div className="about-hero">
 
-          {/* Profile Photo */}
+          
           <div className="profile-photo-area">
             <div className="photo-frame">
               <img
@@ -33,7 +33,7 @@ function About() {
             <div className="star-sticker">✦</div>
           </div>
 
-          {/* Introduction */}
+       
           <div className="intro-area">
 
             <h1 className="hello-heading">
@@ -60,10 +60,8 @@ function About() {
           </div>
         </div>
 
-        {/* About and Contact */}
         <div className="about-details">
 
-          {/* About Me */}
           <div className="detail-column">
 
             <h2 className="section-heading green-heading">
@@ -102,7 +100,7 @@ function About() {
 
           </div>
 
-          {/* Contact */}
+    
           <div className="detail-column">
 
             <h2 className="section-heading purple-heading">
@@ -148,7 +146,7 @@ function About() {
 
       </div>
 
-      {/* Bottom decorations */}
+    
       <div className="about-decoration bottom-decoration">
         <span></span>
         <span></span>

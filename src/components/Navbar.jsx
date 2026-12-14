@@ -15,7 +15,7 @@ const links = [
 
       <div className="max-w-7xl mx-auto flex items-center justify-between">
 
-        {/* Logo */}
+    
         <Link
           to="/"
           className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-purple-400 hover:scale-110 transition duration-300"
@@ -23,7 +23,6 @@ const links = [
           PB<span>..</span>
         </Link>
 
-        {/* Navigation Links */}
         <div className="flex flex-wrap gap-3 md:gap-8 text-xs md:text-sm">
 
           {links.map((item) => (
@@ -44,7 +43,7 @@ const links = [
 
       </div>
 
-      {/* Neon Bottom Line */}
+
       <div className="absolute bottom-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-cyan-400 to-purple-500"></div>
 
     </nav>

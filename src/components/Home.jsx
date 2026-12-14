@@ -5,16 +5,15 @@ function Home() {
   return (
     <section className="relative min-h-[calc(100vh-80px)] md:h-[calc(100vh-80px)] overflow-hidden bg-[#030514] text-white">
 
-      {/* Background Effects */}
+   
       <div className="absolute inset-0 cyber-grid"></div>
       <div className="absolute inset-0 cyber-glow"></div>
       <div className="absolute top-10 left-10 w-40 h-40 bg-purple-500/10 rounded-full blur-3xl animate-pulse"></div>
       <div className="absolute bottom-10 right-10 w-48 h-48 bg-cyan-500/10 rounded-full blur-3xl animate-pulse"></div>
 
-      {/* Hero Content */}
       <div className="relative z-10 max-w-7xl mx-auto min-h-[calc(100vh-80px)] md:h-full grid md:grid-cols-2 items-center px-7 md:px-12 py-8 md:py-6">
 
-        {/* Left Content */}
+  
         <div className="hero-content">
 
           <span className="inline-flex items-center gap-2 border border-purple-500/40 bg-purple-500/10 px-4 py-2 rounded-full text-xs text-purple-300 mb-6">
@@ -43,7 +42,7 @@ function Home() {
             new technologies to create meaningful digital experiences.
           </p>
 
-          {/* Buttons */}
+      
           <div className="flex flex-wrap gap-4 mt-7">
 
             <a
@@ -64,7 +63,6 @@ function Home() {
 
           </div>
 
-          {/* Social Links */}
           <div className="flex gap-5 mt-7 text-sm text-gray-400">
 
             <a
@@ -88,7 +86,7 @@ function Home() {
           </div>
         </div>
 
-        {/* Animated Tech Orbit */}
+       
         <div className="relative flex items-center justify-center mt-12 md:mt-0">
 
           <div className="tech-orbit animate-orbit-float">
@@ -97,7 +95,7 @@ function Home() {
             <div className="orbit orbit-two"></div>
             <div className="orbit orbit-three"></div>
 
-            {/* Center */}
+        
             <div className="tech-center animate-center-glow">
               <span className="text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-purple-500">
                 PB
@@ -108,7 +106,7 @@ function Home() {
               </span>
             </div>
 
-            {/* Floating Tech Cards */}
+       
             <div className="tech-card tech-react">
               <span className="text-3xl text-cyan-300">⚛</span>
               <span>React</span>

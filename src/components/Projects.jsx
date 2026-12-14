@@ -43,13 +43,11 @@ function Projects() {
   return (
     <section className="relative h-[calc(100vh-80px)] overflow-hidden bg-[#030514] text-white px-6 md:px-10 py-4">
 
-      {/* Background Effects */}
       <div className="absolute inset-0 cyber-grid"></div>
       <div className="absolute inset-0 cyber-glow"></div>
 
       <div className="relative z-10 max-w-6xl mx-auto h-full flex flex-col justify-center">
 
-        {/* Heading */}
         <div className="text-center mb-6">
 
           <span className="text-cyan-400 text-xs md:text-sm tracking-[5px]">
@@ -71,7 +69,7 @@ function Projects() {
 
         </div>
 
-        {/* Carousel */}
+   
         <div
           ref={sliderRef}
           className="flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-3"
@@ -132,7 +130,7 @@ function Projects() {
 
         </div>
 
-        {/* Arrow Buttons */}
+   
         <div className="flex justify-center gap-5 mt-5">
 
           <button
