@@ -52,7 +52,7 @@ function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
 
           <p className="text-gray-500 text-xs text-center">
-            © {new Date().getFullYear()} Pallavi Barik. All rights reserved.
+            © {new Date().getFullYear()} @Pallabi_Barik. All rights reserved.
           </p>
 
           <p className="text-gray-500 text-xs">

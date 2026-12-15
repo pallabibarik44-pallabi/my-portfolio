@@ -128,8 +128,8 @@ function Home() {
             </div>
 
             <div className="tech-card tech-ts">
-              <span className="text-2xl font-bold text-blue-400">SQ</span>
-              <span>SQL</span>
+              <span className="text-2xl font-bold text-blue-400">TW</span>
+              <span>Tailwind CSS</span>
             </div>
 
             <div className="tech-card tech-css">
